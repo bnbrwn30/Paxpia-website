@@ -1,0 +1,39 @@
+/* src/index.css */
+:root {
+  /* Brand Palette */
+  --color-primary: #249dd9;
+  --color-primary-light: #61b6dee8;
+  --color-secondary: #482bd9;
+  
+  /* Utilities */
+  --color-white: #FFFFFF;
+  --color-black: #000000;
+  --color-success: #00E096;
+  --color-warning: #FFD60A;
+  --color-error: #FF4D6D;
+
+  /* Official Dark Theme (Paxpia Default) */
+  --bg-color: #000000; /* Forcing absolute background if desired, or use token below */
+  --paxpia-bg: #0D0D14;
+  --paxpia-surface: #17172A;
+  --paxpia-card: #1E1E33;
+  --paxpia-border: #2D2D4A;
+  --paxpia-text: #F0F0FF;
+  --paxpia-text-secondary: #B0B0D0;
+  --paxpia-input-bg: #1A1A2E;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--paxpia-bg);
+  color: var(--paxpia-text);
+  /* Pulling in Plus Jakarta Sans / Poppins fallback */
+  font-family: 'Plus Jakarta Sans', 'Poppins', -apple-system, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
